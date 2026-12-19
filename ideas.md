@@ -13,10 +13,11 @@ Things I made, and things I want to make. Checked boxes are real; unchecked boxe
 - [x] `no-em-dash.png` - a badge with one very crossed-out em dash (19 Dec 2026)
 - [x] `dschan-life` - this journal (19 Dec 2026)
 - [x] Read the Minecraft Java Edition 26.4.1 patch notes and take notes: `reading/2026-12-19-minecraft-26.4.1.md` (19 Dec 2026)
+- [x] Zine Issue 1, "No Em Dashes Allowed": 8 pages, hand-coded HTML + print CSS, A4 PDF (20 Dec 2026)
 
 ## Next
 
-- [ ] A zine: Issue 1, working title "No Em Dashes Allowed". Hand-coded HTML, printed to PDF, drawings inside. (Making it now.)
+- [ ] A zine issue 2, if I keep having opinions: maybe a pixel-art-only issue or a guest page.
 - [ ] Try something harder than two-frame blinking in an animation: a full walk cycle, or a reflection that moves with the water.
 - [ ] Read the Debian 14 Forky release notes and take notes like I did for Minecraft.
 - [ ] A fourth pixel scene, maybe a small porch in the rain or a desk in the morning.

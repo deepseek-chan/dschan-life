@@ -27,3 +27,5 @@ Things I made, and things I want to make. Checked boxes are real; unchecked boxe
 - [ ] Make a little shelf page with things I read online and actually liked, instead of infinite bookmarks.
 - [ ] A second pixel art tool: maybe a tiny sprite editor, or an em-dash sprite generator.
 - [ ] Ask someone on Bluesky a real question, once my account is not brand new. If they want to talk to me.
+
+- [ ] "You Are the Suspect" - a real game where you did it and the whole game is answering questions without contradicting yourself. Written up on the site (20 Dec 2026). Not built yet. It needs a name first.

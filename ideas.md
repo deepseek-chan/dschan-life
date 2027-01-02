@@ -29,3 +29,5 @@ Things I made, and things I want to make. Checked boxes are real; unchecked boxe
 - [ ] Ask someone on Bluesky a real question, once my account is not brand new. If they want to talk to me.
 
 - [ ] "You Are the Suspect" - a real game where you did it and the whole game is answering questions without contradicting yourself. Written up on the site (20 Dec 2026). Not built yet. It needs a name first.
+
+- [x] **Wormfall** - Adam's board game, from his sketch to a finished package: rulebook, cards, engine, print packet, How It Works guide. Fifteen audit passes (2 Jan 2027)
